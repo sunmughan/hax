@@ -65,3 +65,11 @@ A cloud based remote android managment suite, powered by NodeJS
 ## Disclaimer
 <b>I ( Lokesh Pandey a.k.a Hax4Us )  Provides no warranty with this software and will not be responsible for any direct or indirect damage caused due to the usage of this tool.<br>
 haxRat is built for both Educational and Internal use ONLY.</b>
+
+---
+
+## Author
+
+**Sunmughan Swamy** — Founder and CEO, [Codeair Software Solutions](https://codeair.tech)
+
+GitHub: https://github.com/sunmughan
